@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>GIK339 - Labb 1</title>
+</head>
+<body>
+  <script defer src="script.js"></script>
+</body>
+</html>
+
+<!-- 
+1. Beskriver vilken betydelse placeringen av <script>-taggen har.
+Placeringen av <script>-taggen har betydelse för när JavaScript körs. 
+Koden läses in uppifrån och ner, om <script>-taggen placeras i <head> så kan det stoppa 
+laddningen av resten av sidan och göra att koden försöker använda element som ännu inte har laddats.
+
+Om <script>-taggen i stället placeras längst ned i <body> körs den först efter att hela HTML-sidan har lästs in.
+Det gör att sidan kan laddas snabbare och att JavaScript säkert kan arbeta med alla element i dokumentet.
+
+
+2. Beskriver hur attributet defer fungerar. 
+"defer" gör att skriptet laddas i bakgrunden medan HTML fortsätter läsas in.
+Skriptet körd först efter att hela HTML-dokumentet har laddats klart men innan sidan sidan visas färdig. 
+ -->
+
+ 
