@@ -1,8 +1,8 @@
 
 //1. Innan blocket
 console.log(namnVar);
-console.log(namnLet);
-console.log(namnConst); 
+/* console.log(namnLet);
+console.log(namnConst);  */
 
 //2. I ett block
 {
@@ -17,9 +17,9 @@ console.log(namnConst);
 }
 
 //Efter blocket
-console.log(namnConst);
+/* console.log(namnConst); */
 console.log(namnVar);
-console.log(namnLet);
+/* console.log(namnLet); */
 
 /*
 1. Beskriver hur var, let och const skiljer sig gällande block. 
